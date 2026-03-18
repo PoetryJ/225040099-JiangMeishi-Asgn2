@@ -1,0 +1,6 @@
+setting,mse_to_original,psnr_to_original
+reflect_k5_sigma1.0,65.6397,29.9591
+reflect_k5_sigma3.0,133.2346,26.8846
+reflect_k7_sigma3.0,187.9626,25.3901
+noisy,390.3520,22.2162
+denoised_k5_sigma1,99.8079,28.1392
